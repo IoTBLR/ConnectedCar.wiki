@@ -1,4 +1,4 @@
-Welcome to the ConnectedCar wiki!
+# Welcome to the ConnectedCar wiki!
 
     Compared to the Internet of Things, connected cars might seem like a small cog but it is an important one. Gartner expects to see 4.9 billion connected things in use in 2015, that is up 30% from 2014 and due to reach 25 billion by 2020. The connected car is already a reality, and in-vehicle wireless connectivity is rapidly expanding from luxury models and premium brands, to high-volume midmarket models.   
 
